@@ -7,7 +7,7 @@ This folder contains data structure implementations and supporting notes.
 - [Queue](#queue)
 - [Stack](#stack)
 - [Singly Linked List](#singly-linked-list)
-- [Git Notes](#git-notes)
+- [Related: Software Engineering Git Notes](../SoftwareEngineering/README.md)
 - [Back to Root README](../../README.md)
 
 ## Queue
@@ -52,8 +52,8 @@ Run:
 node src/DataStructures/SinglyLinkedList/index.js
 ```
 
-## Git Notes
+## Notes
 
-Additional Git-related notes:
+Git notes were moved under Software Engineering:
 
-- `src/DataStructures/Git/README.md`
+- `src/SoftwareEngineering/Git/README.md`

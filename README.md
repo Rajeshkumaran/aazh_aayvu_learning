@@ -8,6 +8,7 @@ Where learning goes deep
 - [Algorithms](src/Algorithms/README.md)
 - [Data Structures](src/DataStructures/README.md)
 - [Object Oriented Programming](src/ObjectOrientedProgramming/README.md)
+- [Software Engineering](src/SoftwareEngineering/README.md)
 - [System Design](src/SystemDesign/README.md)
 
 ## Setup
