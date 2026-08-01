@@ -42,4 +42,5 @@ function dfs(graph, node, visited = new Set()){
 
 
 dfsUsingStack(graph, "A")
+console.log("-------------------------")
 dfs(graph,"A")
