@@ -5,6 +5,7 @@ This folder contains algorithm implementations and notes.
 ## Navigation
 
 - [Binary Search](#binary-search)
+- [Breadth First Search](#breadth-first-search)
 - [Depth First Search](#depth-first-search)
 - [Back to Root README](../../README.md)
 
@@ -42,6 +43,30 @@ Run:
 
 ```bash
 node src/Algorithms/BinarySearch/index.js
+```
+
+## Breadth First Search
+
+Path: `src/Algorithms/BreadthFirstSearch/index.js`
+
+This example demonstrates Breadth First Search (BFS) on a graph using:
+
+- a queue to visit nodes level by level
+- a `Set` to avoid visiting the same node more than once
+
+BFS has `O(V + E)` time complexity and `O(V)` space complexity, where `V` is
+the number of vertices and `E` is the number of edges.
+
+Expected visited-node order:
+
+```text
+A, B, C, D, E, F, G, h, I, J, K, L
+```
+
+Run:
+
+```bash
+node src/Algorithms/BreadthFirstSearch/index.js
 ```
 
 ## Depth First Search
