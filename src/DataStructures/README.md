@@ -21,12 +21,12 @@ Queue is implemented using a linked list.
 Run:
 
 ```bash
-node src/DataStructures/Queue/index.js
+node src/DataStructures/Queue/demoQueue.js
 ```
 
 ## Stack
 
-Path: `src/DataStructures/Stack/index.js`
+Path: `src/DataStructures/Stack/demoQueue.js`
 
 Stack implementation with operations like push and pop.
 
