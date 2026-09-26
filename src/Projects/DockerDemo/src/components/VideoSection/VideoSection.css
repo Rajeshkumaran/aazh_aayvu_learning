@@ -1,0 +1,30 @@
+.video-section + .video-section {
+  margin-top: 48px;
+}
+
+.section-title {
+  margin: 0 0 18px;
+  color: #0f0f0f;
+  font-size: 1.35rem;
+}
+
+.video-grid {
+  display: grid;
+  gap: 32px 22px;
+}
+
+.landscape-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.portrait-grid {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+@media (max-width: 560px) {
+  .landscape-grid,
+  .portrait-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+}

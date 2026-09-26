@@ -7,11 +7,12 @@ This folder contains algorithm implementations and notes.
 - [Binary Search](#binary-search)
 - [Breadth First Search](#breadth-first-search)
 - [Depth First Search](#depth-first-search)
-- [Back to Root README](../../README.md)
+- [Back to Concepts](../README.md)
+- [Back to Root README](../../../README.md)
 
 ## Binary Search
 
-Path: `src/Algorithms/BinarySearch/index.js`
+Path: `src/Concepts/Algorithms/BinarySearch/index.js`
 
 Binary Search example that compares a linear scan with binary search on a sorted array.
 
@@ -42,12 +43,12 @@ true // Binary search output
 Run:
 
 ```bash
-node src/Algorithms/BinarySearch/index.js
+node src/Concepts/Algorithms/BinarySearch/index.js
 ```
 
 ## Breadth First Search
 
-Path: `src/Algorithms/BreadthFirstSearch/index.js`
+Path: `src/Concepts/Algorithms/BreadthFirstSearch/index.js`
 
 This example demonstrates Breadth First Search (BFS) on a graph using:
 
@@ -66,12 +67,12 @@ A, B, C, D, E, F, G, h, I, J, K, L
 Run:
 
 ```bash
-node src/Algorithms/BreadthFirstSearch/index.js
+node src/Concepts/Algorithms/BreadthFirstSearch/index.js
 ```
 
 ## Depth First Search
 
-Path: `src/Algorithms/DepthFirstSearch/index.js`
+Path: `src/Concepts/Algorithms/DepthFirstSearch/index.js`
 
 This example demonstrates Depth First Search (DFS) on a graph using:
 
@@ -99,5 +100,5 @@ Recursive: A, B, D, E, F, C
 Run:
 
 ```bash
-node src/Algorithms/DepthFirstSearch/index.js
+node src/Concepts/Algorithms/DepthFirstSearch/index.js
 ```

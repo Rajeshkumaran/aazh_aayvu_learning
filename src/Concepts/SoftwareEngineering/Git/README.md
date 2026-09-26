@@ -1,5 +1,8 @@
 # Git Setup & Commands Guide
 
+[Back to Software Engineering](../README.md) ·
+[Back to Root README](../../../../README.md)
+
 ## Setup
 
 ### SSH Configuration

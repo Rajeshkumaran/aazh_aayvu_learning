@@ -1,0 +1,112 @@
+.video-card {
+  min-width: 0;
+}
+
+.video-frame {
+  overflow: hidden;
+  width: 100%;
+  border-radius: 12px;
+  background: #000000;
+}
+
+.video-frame.landscape {
+  aspect-ratio: 16 / 9;
+}
+
+.video-frame.portrait {
+  aspect-ratio: 9 / 16;
+}
+
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.video-details {
+  display: flex;
+  gap: 12px;
+  padding: 14px 2px 10px;
+}
+
+.channel-avatar {
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.video-copy {
+  min-width: 0;
+}
+
+.video-copy h2 {
+  margin: 0 0 5px;
+  color: #0f0f0f;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.video-copy p {
+  margin: 0;
+  color: #606060;
+  font-size: 0.88rem;
+}
+
+.reactions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-left: 52px;
+}
+
+.reaction-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  color: #0f0f0f;
+  background: #f2f2f2;
+  font: inherit;
+  cursor: pointer;
+}
+
+.reaction-button:hover {
+  background: #e5e5e5;
+}
+
+.reaction-button:focus-visible {
+  outline: 2px solid #065fd4;
+  outline-offset: 2px;
+}
+
+.reaction-button svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+}
+
+.reaction-count {
+  min-width: 12px;
+  color: #606060;
+  font-size: 0.8rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+
+.like-button svg {
+  transition:
+    color 160ms ease,
+    transform 160ms ease;
+}
+
+.like-button:active svg {
+  color: #ff0000;
+  transform: scale(1.25) rotate(-8deg);
+}

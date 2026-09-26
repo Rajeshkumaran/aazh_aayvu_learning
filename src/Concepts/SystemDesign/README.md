@@ -5,11 +5,12 @@ This folder contains system design implementations and notes.
 ## Navigation
 
 - [LRU Cache](#lru-cache)
-- [Back to Root README](../../README.md)
+- [Back to Concepts](../README.md)
+- [Back to Root README](../../../README.md)
 
 ## LRU Cache
 
-Path: `src/SystemDesign/LRUCache/index.js`
+Path: `src/Concepts/SystemDesign/LRUCache/index.js`
 
 LRU Cache implementation using a `Map` for O(1) lookups and a doubly linked list for O(1) insertion, deletion, and recency updates.
 
@@ -24,5 +25,5 @@ This implementation supports:
 Run:
 
 ```bash
-node src/SystemDesign/LRUCache/index.js
+node src/Concepts/SystemDesign/LRUCache/index.js
 ```
